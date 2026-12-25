@@ -1,0 +1,8 @@
+.build/
+*.app/
+Keyflow-macOS.zip
+.DS_Store
+.env
+.env.*
+*.xcuserstate
+xcuserdata/

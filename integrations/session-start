@@ -1,0 +1,8 @@
+#!/bin/zsh
+# Optional SessionStart hook for a local macOS agent. Forward only the working directory.
+set -u
+app="${0:A:h:h}/Keyflow.app"
+[[ -d "$app" ]] || exit 0
+project=$(/usr/bin/plutil -extract cwd raw -o - - 2>/dev/null) || exit 0
+[[ "$project" == /* && -d "$project" && "$project" != / && "$project" != "$HOME" ]] || exit 0
+/usr/bin/open -g -a "$app" "$project" >/dev/null 2>&1 || true

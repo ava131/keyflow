@@ -1,0 +1,11 @@
+#!/bin/zsh
+# Open the current project or an explicitly supplied directory.
+set -eu
+app="${0:A:h:h}/Keyflow.app"
+dir="${1:-$PWD}"
+dir="${dir:A}"
+if [[ $# -gt 1 || ! -d "$dir" || "$dir" == / || "$dir" == "$HOME" ]]; then
+    echo "Usage: keyflow [project-directory]" >&2
+    exit 2
+fi
+exec /usr/bin/open -g -a "$app" "$dir"
