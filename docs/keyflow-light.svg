@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
-  <title id="title">Keyflow</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="272" viewBox="0 0 1560 272" role="img" aria-labelledby="title">
+  <title id="title">Keyflow — Show your work.</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       #cursor { animation: blink 1.4s step-end infinite; }
@@ -7,40 +7,48 @@
     }
   </style>
   <defs>
-    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="736" y2="0">
-      <stop stop-color="#00ae81"/>
-      <stop offset=".35" stop-color="#009da9"/>
-      <stop offset=".69" stop-color="#347fe6"/>
-      <stop offset="1" stop-color="#8551db"/>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1370" y2="0">
+      <stop stop-color="#00a878"/>
+      <stop offset=".35" stop-color="#009baa"/>
+      <stop offset=".69" stop-color="#3279dc"/>
+      <stop offset="1" stop-color="#814ad7"/>
     </linearGradient>
-    <pattern id="scan" patternUnits="userSpaceOnUse" width="10" height="5">
-      <rect width="10" height="1" fill="#102344" opacity=".16"/>
+    <pattern id="scan" patternUnits="userSpaceOnUse" width="10" height="6">
+      <rect width="10" height="1.5" fill="#102344" opacity=".16"/>
     </pattern>
-    <g id="letters" fill-rule="evenodd">
-      <!-- K -->
-      <path d="M0 0H30V40H40V30H50V10H60V0H90V20H80V40H70V50H60V60H70V70H80V90H90V110H60V100H50V80H40V70H30V110H0Z"/>
-      <!-- E -->
-      <path d="M105 0H185V25H135V43H175V67H135V85H185V110H105Z"/>
-      <!-- Y -->
-      <path d="M200 0H230V30H240V45H250V30H260V0H290V40H280V55H270V65H260V110H230V65H220V55H210V40H200Z"/>
-      <!-- F -->
-      <path d="M305 0H385V25H335V45H375V70H335V110H305Z"/>
-      <!-- L -->
-      <path d="M400 0H430V85H480V110H400Z"/>
-      <!-- O -->
-      <path d="M505 0H575V10H585V100H575V110H505V100H495V10H505ZM525 25V85H555V25Z"/>
-      <!-- W -->
-      <path d="M600 0H630V75H640V45H670V75H680V0H710V90H700V110H665V100H660V90H650V100H645V110H610V90H600Z"/>
+    <g id="words">
+      <!-- SHOW -->
+      <path d="M10 0H80V10H90V32H60V24H30V43H80V53H90V100H80V110H10V100H0V78H30V86H60V67H10V57H0V10H10Z"/>
+      <path d="M106 0H136V42H166V0H196V110H166V68H136V110H106Z"/>
+      <path fill-rule="evenodd" d="M222 0H292V10H302V100H292V110H222V100H212V10H222ZM242 25V85H272V25Z"/>
+      <path d="M318 0H348V75H358V45H388V75H398V0H428V90H418V110H383V100H378V90H368V100H363V110H328V90H318Z"/>
+      <!-- YOUR -->
+      <path d="M488 0H518V30H528V45H538V30H548V0H578V40H568V55H558V65H548V110H518V65H508V55H498V40H488Z"/>
+      <path fill-rule="evenodd" d="M604 0H674V10H684V100H674V110H604V100H594V10H604ZM624 25V85H654V25Z"/>
+      <path d="M700 0H730V85H760V0H790V100H780V110H710V100H700Z"/>
+      <path fill-rule="evenodd" d="M806 0H886V10H896V60H886V70H876V80H886V90H896V110H866V100H856V85H846V75H836V110H806ZM836 25V50H866V25Z"/>
+      <!-- WORK. -->
+      <path d="M956 0H986V75H996V45H1026V75H1036V0H1066V90H1056V110H1021V100H1016V90H1006V100H1001V110H966V90H956Z"/>
+      <path fill-rule="evenodd" d="M1092 0H1162V10H1172V100H1162V110H1092V100H1082V10H1092ZM1112 25V85H1142V25Z"/>
+      <path fill-rule="evenodd" d="M1188 0H1268V10H1278V60H1268V70H1258V80H1268V90H1278V110H1248V100H1238V85H1228V75H1218V110H1188ZM1218 25V50H1248V25Z"/>
+      <path d="M1294 0H1324V40H1334V30H1344V10H1354V0H1384V20H1374V40H1364V50H1354V60H1364V70H1374V90H1384V110H1354V100H1344V80H1334V70H1324V110H1294Z"/>
+      <path d="M1400 80H1430V110H1400Z"/>
     </g>
   </defs>
-  <g transform="translate(46 27)">
+  <!-- A small command prompt and a monospaced signature. -->
+  <g transform="translate(780 48)">
+    <path d="M-585 0H-184M184 0H585" stroke="#253753" stroke-opacity=".22" stroke-width="2"/>
+    <path fill="#008b68" d="M-145 -15H-136V-8H-128V0H-120V7H-128V14H-136V21H-145V12H-138V5H-131V2H-138V-5H-145ZM-115 13H-95V20H-115Z"/>
+    <text x="31" y="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="40" font-weight="bold" letter-spacing="10" fill="#253753">KEYFLOW</text>
+  </g>
+  <g transform="translate(17 114)">
     <g fill="#172a45">
-      <use xlink:href="#letters" x="8" y="10"/>
-      <use xlink:href="#letters" x="4" y="6"/>
-      <use xlink:href="#letters" y="3"/>
+      <use xlink:href="#words" x="8" y="10"/>
+      <use xlink:href="#words" x="4" y="6"/>
+      <use xlink:href="#words" y="3"/>
     </g>
-    <use xlink:href="#letters" fill="url(#face)"/>
-    <use xlink:href="#letters" fill="url(#scan)"/>
-    <path id="cursor" fill="#009977" d="M740 91H808V111H740Z"/>
+    <use xlink:href="#words" fill="url(#face)"/>
+    <use xlink:href="#words" fill="url(#scan)"/>
+    <path id="cursor" fill="#008b68" d="M1454 91H1526V111H1454Z"/>
   </g>
 </svg>

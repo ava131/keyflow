@@ -1,12 +1,11 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/keyflow-dark.svg">
-    <img src="docs/keyflow-light.svg" width="800" alt="Keyflow">
+    <img src="docs/keyflow-light.svg" width="900" alt="Keyflow — Show your work.">
   </picture>
 </h1>
 
 <p align="center">
-  <strong>Show your work.</strong><br>
   Watch your coding agent’s edits appear one character at a time in a floating macOS window.
 </p>
 
