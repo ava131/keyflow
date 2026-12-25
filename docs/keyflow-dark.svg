@@ -1,12 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1560" height="272" viewBox="0 0 1560 272" role="img" aria-labelledby="title">
   <title id="title">Keyflow — Show your work.</title>
   <style>
+    /* The clip edge and the cursor share the same character boundaries.
+       Both spaces get a beat. Static and reduced-motion views show the full line. */
     @media (prefers-reduced-motion: no-preference) {
-      #cursor { animation: blink 1.4s step-end infinite; }
-      @keyframes blink { 65% { opacity: 0; } }
+      #shutter, #carriage { animation: type 2.8s step-end both; }
+      #cursor { animation: blink 1.25s step-end 2.8s infinite; }
+      @keyframes type {
+        0% { transform: translateX(-1454px); }
+        10% { transform: translateX(-1348px); }
+        15% { transform: translateX(-1242px); }
+        20% { transform: translateX(-1136px); }
+        26% { transform: translateX(-1010px); }
+        32% { transform: translateX(-966px); }
+        38% { transform: translateX(-860px); }
+        44% { transform: translateX(-754px); }
+        49% { transform: translateX(-648px); }
+        55% { transform: translateX(-542px); }
+        61% { transform: translateX(-498px); }
+        68% { transform: translateX(-372px); }
+        74% { transform: translateX(-266px); }
+        80% { transform: translateX(-160px); }
+        86% { transform: translateX(-54px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes blink { 60% { opacity: 0; } }
     }
   </style>
   <defs>
+    <clipPath id="reveal" clipPathUnits="userSpaceOnUse">
+      <rect id="shutter" width="1454" height="124"/>
+    </clipPath>
     <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1370" y2="0">
       <stop stop-color="#72f5be"/>
       <stop offset=".35" stop-color="#51dcd9"/>
@@ -42,13 +66,17 @@
     <text x="31" y="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="40" font-weight="bold" letter-spacing="10" fill="#d0dded">KEYFLOW</text>
   </g>
   <g transform="translate(17 114)">
-    <g fill="#293558">
-      <use xlink:href="#words" x="8" y="10"/>
-      <use xlink:href="#words" x="4" y="6"/>
-      <use xlink:href="#words" y="3"/>
+    <g clip-path="url(#reveal)">
+      <g fill="#293558">
+        <use xlink:href="#words" x="8" y="10"/>
+        <use xlink:href="#words" x="4" y="6"/>
+        <use xlink:href="#words" y="3"/>
+      </g>
+      <use xlink:href="#words" fill="url(#face)"/>
+      <use xlink:href="#words" fill="url(#scan)"/>
     </g>
-    <use xlink:href="#words" fill="url(#face)"/>
-    <use xlink:href="#words" fill="url(#scan)"/>
-    <path id="cursor" fill="#72efc1" d="M1454 91H1526V111H1454Z"/>
+    <g id="carriage">
+      <path id="cursor" fill="#72efc1" d="M1454 91H1526V111H1454Z"/>
+    </g>
   </g>
 </svg>

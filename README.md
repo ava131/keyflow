@@ -62,3 +62,10 @@ open Keyflow.app
 - **控制范围**。默认配置不改写客户端 hooks。自动回放不会执行捕获到的命令。`Run` 会在当前目录用本机 zsh 执行你提交的命令。
 
 [使用指南与测试](docs/guide.md) · [终端启动器与可选 SessionStart 集成](integrations/README.md) · [文件监听](Sources/Watcher.swift) · [差异计算](Sources/Patch.swift) · [回放逻辑](Sources/Player.swift)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/dedication-dark.png">
+    <img src="docs/dedication-light.png" width="556" alt="缅怀那个手写代码的时代。">
+  </picture>
+</p>
