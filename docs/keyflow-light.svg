@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="174" viewBox="0 0 900 174" role="img" aria-labelledby="title">
+  <title id="title">Keyflow</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #cursor { animation: blink 1.4s step-end infinite; }
+      @keyframes blink { 65% { opacity: 0; } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="736" y2="0">
+      <stop stop-color="#00ae81"/>
+      <stop offset=".35" stop-color="#009da9"/>
+      <stop offset=".69" stop-color="#347fe6"/>
+      <stop offset="1" stop-color="#8551db"/>
+    </linearGradient>
+    <pattern id="scan" patternUnits="userSpaceOnUse" width="10" height="5">
+      <rect width="10" height="1" fill="#102344" opacity=".16"/>
+    </pattern>
+    <g id="letters" fill-rule="evenodd">
+      <!-- K -->
+      <path d="M0 0H30V40H40V30H50V10H60V0H90V20H80V40H70V50H60V60H70V70H80V90H90V110H60V100H50V80H40V70H30V110H0Z"/>
+      <!-- E -->
+      <path d="M105 0H185V25H135V43H175V67H135V85H185V110H105Z"/>
+      <!-- Y -->
+      <path d="M200 0H230V30H240V45H250V30H260V0H290V40H280V55H270V65H260V110H230V65H220V55H210V40H200Z"/>
+      <!-- F -->
+      <path d="M305 0H385V25H335V45H375V70H335V110H305Z"/>
+      <!-- L -->
+      <path d="M400 0H430V85H480V110H400Z"/>
+      <!-- O -->
+      <path d="M505 0H575V10H585V100H575V110H505V100H495V10H505ZM525 25V85H555V25Z"/>
+      <!-- W -->
+      <path d="M600 0H630V75H640V45H670V75H680V0H710V90H700V110H665V100H660V90H650V100H645V110H610V90H600Z"/>
+    </g>
+  </defs>
+  <g transform="translate(46 27)">
+    <g fill="#172a45">
+      <use xlink:href="#letters" x="8" y="10"/>
+      <use xlink:href="#letters" x="4" y="6"/>
+      <use xlink:href="#letters" y="3"/>
+    </g>
+    <use xlink:href="#letters" fill="url(#face)"/>
+    <use xlink:href="#letters" fill="url(#scan)"/>
+    <path id="cursor" fill="#009977" d="M740 91H808V111H740Z"/>
+  </g>
+</svg>

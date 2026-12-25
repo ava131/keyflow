@@ -1,12 +1,22 @@
-# Keyflow
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/keyflow-dark.svg">
+    <img src="docs/keyflow-light.svg" width="800" alt="Keyflow">
+  </picture>
+</h1>
 
-**Show your work.** Watch your coding agent’s edits appear one character at a time in a floating macOS window.
+<p align="center">
+  <strong>Show your work.</strong><br>
+  Watch your coding agent’s edits appear one character at a time in a floating macOS window.
+</p>
 
 以前手搓代码，打完 `import numpy as np`，光标在行尾闪两下，正好够想想下一行怎么写。
 
 现在把任务交给 AI，再看一眼，十几个文件已经改完了。我想知道它刚才在干什么，也有点想念代码一个字母一个字母长出来的样子。于是有了 Keyflow。
 
-![Keyflow 逐字回放一段 NumPy softmax，另一个项目有改动时标题栏出现未读角标](docs/keyflow.gif)
+<p align="center">
+  <img src="docs/keyflow.gif" width="478" alt="Keyflow 逐字回放一段 NumPy softmax，另一个项目有改动时标题栏出现未读角标">
+</p>
 
 Keyflow 在文件保存后计算差异，把新增内容逐字打出来，删掉的行用删除线标出。动画可以慢慢看，AI 照常工作。你看到的是根据保存结果重建的回放，生成时的每个 token 和真实按键顺序无法从文件里还原。
 
